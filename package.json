@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "server": "json-server --watch db.json --port 5002"
+    "start": "npx json-server --watch db.json --host 0.0.0.0 --port $PORT",
+    "dev": "json-server --watch db.json --port 4000"
   },
   "keywords": [],
   "author": "",
